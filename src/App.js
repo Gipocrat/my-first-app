@@ -4,7 +4,7 @@ import MyComponent from './Counter'
 function App() {
   return (
     <div>
-      <h1>Мое React-приложение</h1>
+      {/* <h1>Мое React-приложение</h1> */}
       <MyComponent />
     </div>
   );
